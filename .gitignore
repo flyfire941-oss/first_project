@@ -1,1 +1,4 @@
+*.log
 .DS_Store
+logs/*
+!rare_critical_logs.log
